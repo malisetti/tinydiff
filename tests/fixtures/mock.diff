@@ -1,0 +1,47 @@
+diff --git a/src/a.rs b/src/a.rs
+index 1111111..2222222 100644
+--- a/src/a.rs
++++ b/src/a.rs
+@@ -1,12 +1,12 @@
+ ctx-a-1
+ ctx-a-2
+ ctx-a-3
+ ctx-a-4
+ ctx-a-5
+ ctx-a-6
+-removed-a
++added-a
+ ctx-a-7
+ ctx-a-8
+ ctx-a-9
+ ctx-a-10
+ ctx-a-11
+ ctx-a-12
+diff --git a/src/b.rs b/src/b.rs
+index 3333333..4444444 100644
+--- a/src/b.rs
++++ b/src/b.rs
+@@ -1,8 +1,8 @@
+ ctx-b-1
+ ctx-b-2
+ ctx-b-3
+ ctx-b-4
+-removed-b
++added-b
+ ctx-b-5
+ ctx-b-6
+ ctx-b-7
+ ctx-b-8
+diff --git a/src/c.rs b/src/c.rs
+index 5555555..6666666 100644
+--- a/src/c.rs
++++ b/src/c.rs
+@@ -1,6 +1,6 @@
+ ctx-c-1
+ ctx-c-2
+ ctx-c-3
+-removed-c
++added-c
+ ctx-c-4
+ ctx-c-5
+ ctx-c-6
